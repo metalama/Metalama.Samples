@@ -1,10 +1,10 @@
 <Project>
   <PropertyGroup>
-    <MetalamaCompilerVersion Condition="'$(MetalamaCompilerVersion)' == ''">2027.0.7-preview</MetalamaCompilerVersion>
-    <MetalamaVersion Condition="'$(MetalamaVersion)' == ''">2027.0.11-preview</MetalamaVersion>
-    <MetalamaPremiumVersion Condition="'$(MetalamaPremiumVersion)' == ''">2027.0.11-preview</MetalamaPremiumVersion>
-    <MetalamaSamplesReleaseVersion>2027.0.11-preview</MetalamaSamplesReleaseVersion>
-    <MetalamaSamplesReleaseMainVersion>2027.0.11</MetalamaSamplesReleaseMainVersion>
-    <BackstageVersion Condition="'$(BackstageVersion)' == ''">2027.0.12-preview</BackstageVersion>
+    <MetalamaCompilerVersion Condition="'$(MetalamaCompilerVersion)' == ''">2027.0.8-rc</MetalamaCompilerVersion>
+    <MetalamaVersion Condition="'$(MetalamaVersion)' == ''">2027.0.12-rc</MetalamaVersion>
+    <MetalamaPremiumVersion Condition="'$(MetalamaPremiumVersion)' == ''">2027.0.12-rc</MetalamaPremiumVersion>
+    <MetalamaSamplesReleaseVersion>2027.0.12-rc</MetalamaSamplesReleaseVersion>
+    <MetalamaSamplesReleaseMainVersion>2027.0.12</MetalamaSamplesReleaseMainVersion>
+    <BackstageVersion Condition="'$(BackstageVersion)' == ''">2027.0.13-rc</BackstageVersion>
   </PropertyGroup>
 </Project>
